@@ -1,0 +1,5 @@
+flask==3.0.3
+ollama==0.3.3
+pandas==2.2.2
+google-cloud-bigquery==3.25.0
+python-dotenv==1.0.1
